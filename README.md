@@ -9,6 +9,6 @@
 
 <div align="center">
 
-[strawpage](https://zaiheng.straw.page) ⠀♡ ⠀[atabook](https://ziaoruis.atabook.org)
+[strawpage](https://zaiheng.straw.page) ⠀♡ ⠀[atabook](https://ziaoruis.atabook.org)⠀⠀♡⠀⠀[prns](https://pronouns.cc/@ziaoruis)
 
 </div>

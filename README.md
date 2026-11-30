@@ -4,7 +4,7 @@
 
 <div align="center">
 
-![Profile view counter on GitHub](https://komarev.com/ghpvc/?username=wholesome-rockstar&label=shulings+˚⊹&color=ddebe7)
+![Profile view counter on GitHub](https://komarev.com/ghpvc/?username=wholesome-rockstar&label=peeps+ଘ⁠(⁠ ⁠ˊ⁠ᵕ⁠ˋ⁠ ⁠)⁾&color=ddebe7)
 
 
 <div align="center">

@@ -4,11 +4,9 @@
 
 <div align="center">
 
-![Profile view counter on GitHub](https://komarev.com/ghpvc/?username=wholesome-rockstar&label=peeps+ଘ⁠(⁠ ⁠ˊ⁠ᵕ⁠ˋ⁠ ⁠)⁾&color=ddebe7)
+![Profile view counter on GitHub](https://komarev.com/ghpvc/?username=wholesome-rockstar&label=hello+there+ᵔoᵔ&color=afc7dc)
 
 
 <div align="center">
 
-[strawpage](https://zaiheng.straw.page) ⠀♡ ⠀[atabook](https://miroshuu.atabook.org)⠀⠀♡⠀⠀[tree](https://colormytree.me/2026/01M8NABBCCNZB1WR6YQVRV7KGE)
-
-</div>
+[strawpage](https://zaiheng.straw.page) ⠀ノ ⠀[atabook](https://miroshuu.atabook.org)
